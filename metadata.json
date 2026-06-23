@@ -1,0 +1,6 @@
+{
+  "name": "AI Godot Project Generator",
+  "description": "An AI-powered generator that converts natural language prompts into complete, ready-to-open Godot Engine 4.x game projects as downloadable ZIP files containing scenes, GDScripts, and configurations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
